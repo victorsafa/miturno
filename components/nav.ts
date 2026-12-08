@@ -1,0 +1,28 @@
+import {
+  LayoutDashboard,
+  CalendarDays,
+  Users,
+  Network,
+  Clock3,
+  Inbox,
+  Palmtree,
+  Files,
+  ChartNoAxesCombined,
+  Bell,
+  Settings,
+  CreditCard,
+} from 'lucide-react';
+export const nav = [
+  { id: 'inicio', label: 'Inicio', Icon: LayoutDashboard },
+  { id: 'cuadrante', label: 'Cuadrante', Icon: CalendarDays },
+  { id: 'empleados', label: 'Empleados', Icon: Users },
+  { id: 'departamentos', label: 'Departamentos', Icon: Network },
+  { id: 'control-horario', label: 'Control horario', Icon: Clock3 },
+  { id: 'solicitudes', label: 'Solicitudes', Icon: Inbox },
+  { id: 'ausencias', label: 'Vacaciones y ausencias', Icon: Palmtree },
+  { id: 'documentos', label: 'Documentos', Icon: Files },
+  { id: 'informes', label: 'Informes', Icon: ChartNoAxesCombined },
+  { id: 'notificaciones', label: 'Notificaciones', Icon: Bell },
+  { id: 'configuracion', label: 'Configuración', Icon: Settings },
+  { id: 'suscripcion', label: 'Mi suscripción', Icon: CreditCard },
+];
